@@ -5,23 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css"/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <title>Document</title>
 </head>
 <body>
-    <div class="header">
-        <div class="header1">
-            <h1 class="header-para1">Safeekur.</h1>
-        </div>
-        <div class="links">
-             <div class="link1"><p >Home</p></div>
-             <div class="link1"><p><a href="#About" style="color:black">About</a></p></div>
-             <div class="link1"><p ><a href="#Skills" style="color:black">Skills</a></p></div>
-             <div class="link1"><p><a href="#Projects" style="color:black">Projects</a></p></div>
-             <div class="link1"><p><a href="#Contact" style="color:black">Contact</a></p></div>
-        </div>
-    </div>
+    <header class="header">
+
+  <div class="header1">
+    <h1 class="header-para1">Safeekur.</h1>
+  </div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <label for="nav-toggle" class="menu">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+  <nav class="mobile-nav">
+    <label for="nav-toggle" class="close-btn">
+      <i class="fa-solid fa-xmark"></i>
+    </label>
+
+    <a class="nav-link" href="#">Home</a>
+    <a class="nav-link" href="#About">About</a>
+    <a class="nav-link" href="#Skills">Skills</a>
+    <a class="nav-link" href="#Projects">Projects</a>
+    <a class="nav-link" href="#Contact">Contact</a>
+  </nav>
+
+
+  <div class="links">
+    <div class="link1"><p>Home</p></div>
+    <div class="link1"><p><a href="#About" style="color:black">About</a></p></div>
+    <div class="link1"><p><a href="#Skills" style="color:black">Skills</a></p></div>
+    <div class="link1"><p><a href="#Projects" style="color:black">Projects</a></p></div>
+    <div class="link1"><p><a href="#Contact" style="color:black">Contact</a></p></div>
+  </div>
+
+</header>
+
     <div class="profile">
          <div class="details">
             <h1 class="details-para1">Hi, I'm <b class="details-para12">Safeekur Rahman</b></h1>
@@ -136,18 +157,18 @@
   <div class="contact-box">
     <div class="contact-item">
       <div class="icon email">✉</div>
-      <p>safeerahuman2004@gmail.com</p>
+      <p class="sa1">safeerahuman2004@gmail.com</p>
     </div>
 
     <div class="divider"></div>
     <div class="contact-item">
       <div class="icon phone">📞</div>
-      <p>8428408669</p>
+      <p class="sa1">8428408669</p>
     </div>
     <div class="divider"></div>
     <div class="contact-item">
       <div class="icon linkedin">in</div>
-      <p>linkedin.com/in/safeekur</p>
+      <p class="sa1">linkedin.com/in/safeekur</p>
     </div>
 
   </div>
